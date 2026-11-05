@@ -191,3 +191,158 @@ body,
         height: 110px;
     }
 }
+
+
+/* =================================
+   RESPONSIVE KHUSUS TAMPILAN HP
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* Panel navigasi */
+    #menuPanel {
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        width: auto;
+        box-sizing: border-box;
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    #menuPanel h2 {
+        font-size: 16px;
+        margin-bottom: 4px;
+    }
+
+    #menuPanel p {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    /* Tombol navigasi dua kolom */
+    #menuPanel button {
+        display: inline-block;
+        vertical-align: top;
+        width: calc(50% - 5px);
+        box-sizing: border-box;
+        padding: 10px 5px;
+        margin: 0 3px 6px 0;
+        font-size: 12px;
+        border-radius: 6px;
+    }
+
+    /* Panel informasi */
+    #infoPanel {
+        top: auto;
+        bottom: 12px;
+        left: 10px;
+        right: 10px;
+        width: auto;
+        max-height: 32vh;
+        box-sizing: border-box;
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    #infoPanel h2 {
+        font-size: 16px;
+        margin-bottom: 4px;
+    }
+
+    #infoPanel .info-subtitle {
+        font-size: 10px;
+        margin-bottom: 8px;
+    }
+
+    .foto-jembatan {
+        height: 85px;
+        margin-bottom: 8px;
+    }
+
+    .deskripsi-jembatan {
+        font-size: 11px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .info-grid {
+        gap: 6px;
+        margin-bottom: 12px;
+    }
+
+    .info-item {
+        padding: 8px;
+    }
+
+    .info-item span {
+        font-size: 10px;
+        margin-bottom: 4px;
+    }
+
+    .info-item strong {
+        font-size: 11px;
+    }
+
+    #infoPanel h3 {
+        font-size: 13px;
+        margin-bottom: 8px;
+        padding-bottom: 6px;
+    }
+
+    .fungsi-item {
+        padding-left: 8px;
+        margin-bottom: 9px;
+    }
+
+    .fungsi-item strong {
+        font-size: 11px;
+    }
+
+    .fungsi-item p {
+        font-size: 10px;
+        line-height: 1.4;
+        margin-top: 3px;
+    }
+}
+
+
+/* Perbaikan susunan tombol navigasi HP */
+@media screen and (max-width: 600px) {
+
+    #menuPanel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 8px;
+        row-gap: 8px;
+        padding: 14px;
+    }
+
+    /* Judul memenuhi dua kolom */
+    #menuPanel h2,
+    #menuPanel p {
+        grid-column: 1 / -1;
+    }
+
+    #menuPanel h2 {
+        font-size: 16px;
+        margin: 0;
+    }
+
+    #menuPanel p {
+        font-size: 11px;
+        margin: 0 0 4px;
+    }
+
+    /* Tombol memenuhi masing-masing kolom */
+    #menuPanel button {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px 5px;
+        margin: 0;
+        font-size: 12px;
+        text-align: center;
+        min-height: 44px;
+    }
+}
