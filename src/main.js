@@ -5,7 +5,7 @@ import "./style.css";
 // ================================
 // CESIUM ION ACCESS TOKEN
 // ================================
-Cesium.Ion.defaultAccessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI3ZmRkMDIyOS0zNmZlLTRiMzgtYWYwZS01NDZjOTkzOTg1NWUiLCJpZCI6NDU4MDQ3LCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoidW5kZWZpbmVkX2RlZmF1bHQiLCJpYXQiOjE3ODQ0NTA4ODh9.nhdgV1mc0h5e99FZJRpr9IfW-KTH1gUwHA4-ycmVKVc";
+Cesium.Ion.defaultAccessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IkRkZ0FHUkxqUEw3dkxSUGoiLCJqdGkiOiI2MjE3ODBmNi02ZTdmLTRjZjktOGRjNS1kMDc2YWJhNTU1ODAiLCJpZCI6NDU4MDQ3LCJzdWIiOiJGYWtocmkgUHJpYWJhZGEiLCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoiVmlzdWFsaXNhc2kgSmVtYmF0YW4gS2FiYW5hcmFuIiwiaWF0IjoxNzkzODcyODcwfQ.XrqcuenO5jFBPMrpLdDygis6ttLtDti2N-yr44JRUSk";
 
 // ================================
 // ASSET MODEL JEMBATAN
