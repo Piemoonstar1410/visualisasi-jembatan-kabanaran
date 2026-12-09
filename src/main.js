@@ -10,7 +10,7 @@ Cesium.Ion.defaultAccessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZS
 // ================================
 // ASSET MODEL JEMBATAN
 // ================================
-const ASSET_ID = 5169938;
+const ASSET_ID = 6246642;
 // OSM Buildings
 const OSM_BUILDINGS_ASSET_ID = 96188;
 // ================================
